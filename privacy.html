@@ -48,15 +48,15 @@
 <p>사용자가 원할 경우 본인의 구글 계정에 연결해 기록과 사진을 <strong>사용자 본인의 구글 드라이브</strong>에 백업할 수 있습니다.</p>
 <ul>
   <li>백업 데이터는 사용자 본인의 구글 드라이브에 저장되며, 개발자는 사본을 보관하지 않습니다.</li>
-  <li>앱은 자신이 만든 백업 파일을 읽고 쓰기 위한 권한만 요청합니다. 사용자의 다른 구글 드라이브 파일에는 접근하지 않습니다.</li>
+  <li>백업은 구글 드라이브의 <strong>앱 전용 숨김 영역(App Data)</strong>에 저장됩니다. 따라서 일반 "내 드라이브" 파일 목록에는 보이지 않으며, 앱이 만든 자기 백업 파일만 읽고 씁니다. 사용자의 다른 구글 드라이브 파일에는 접근하지 않습니다.</li>
   <li>구글 로그인 토큰은 사용자 기기의 보안 저장소(키체인)에만 보관되며 외부로 전송되지 않습니다.</li>
-  <li>구글 계정 연동은 설정에서 언제든 해제할 수 있습니다.</li>
+  <li>구글 계정 연동은 앱 설정에서 언제든 해제할 수 있습니다(연동을 해제하면 이후 백업이 중단됩니다).</li>
 </ul>
 
 <h2>4. 정보의 보관과 삭제</h2>
 <ul>
   <li>앱을 삭제하면 기기 안의 데이터가 함께 삭제됩니다.</li>
-  <li>구글 드라이브 백업은 설정에서 연동을 해제하거나, 구글 드라이브에서 백업 파일을 직접 삭제하여 제거할 수 있습니다.</li>
+  <li>구글 드라이브 백업 데이터는 앱 전용 숨김 영역에 저장되어 일반 드라이브 화면에는 보이지 않습니다. 삭제하려면 컴퓨터 웹 브라우저에서 구글 드라이브 → 설정(톱니바퀴) → 설정 → <strong>앱 관리</strong>로 들어가 KinnyLog 항목의 <strong>"숨겨진 앱 데이터 삭제"</strong>를 선택하세요. 또는 구글 계정의 보안 설정에서 이 앱의 접근 권한을 해제할 수 있습니다.</li>
 </ul>
 
 <h2>5. 제3자 제공</h2>
@@ -93,15 +93,15 @@
 <p>If you choose, you can connect your own Google account to back up your entries and photos to <strong>your own Google Drive</strong>.</p>
 <ul>
   <li>Backup data is stored in your own Google Drive. The developer keeps no copy.</li>
-  <li>The app requests permission only to read and write the backup files it creates. It does not access your other Google Drive files.</li>
+  <li>The backup is stored in a <strong>hidden, app-specific area (App Data)</strong> of your Google Drive. It does not appear among your normal "My Drive" files, and the app only reads and writes the backup files it created. It does not access your other Google Drive files.</li>
   <li>Your Google sign-in tokens are kept only in your device's secure storage (Keychain) and are never sent elsewhere.</li>
-  <li>You can disconnect the Google account at any time in Settings.</li>
+  <li>You can disconnect the Google account at any time in the app's Settings (disconnecting stops further backups).</li>
 </ul>
 
 <h2>4. Data Retention and Deletion</h2>
 <ul>
   <li>Deleting the app removes the data stored on your device.</li>
-  <li>For the Google Drive backup, disconnect in Settings or delete the backup files directly from your Google Drive.</li>
+  <li>The Google Drive backup is stored in a hidden, app-specific area and is not visible among your normal Drive files. To delete it, open Google Drive in a web browser, go to Settings (gear) → Settings → <strong>Manage Apps</strong>, find KinnyLog, and choose <strong>"Delete hidden app data."</strong> You can also revoke the app's access from your Google Account security settings.</li>
 </ul>
 
 <h2>5. Third Parties</h2>
